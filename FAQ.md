@@ -42,7 +42,7 @@ The weather fields, including also sunset and sunrise, need weather data to be a
 I might do that in the future, but it's a lot of work. I have it on my list but no promises for when this might happen.
 
 ### Will you add support for Open Weather API?
-Not short term at least. I don't want to add the complexity having multiple weather data sources would mean. I've also seen that other watch faces with support for it have recieved quite a lot of negative reviews from users that can't figure out how to get a API token which makes me a bit less keen on working on this...
+Not short term at least. I don't want to add the complexity having multiple weather data sources would mean. I've also seen that other watch faces with support for it have received quite a lot of negative reviews from users that can't figure out how to get a API token which makes me a bit less keen on working on this...
 
 ### Can you make the font larger / configurable?
 You can check out my other watchface Segment34 MAX, it is basically the same but with larger text.
